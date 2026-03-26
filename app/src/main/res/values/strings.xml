@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">DocLens</string>
+
+    <string name="feed_screen_title">Documents feed</string>
+    <string name="feed_screen_empty_gallery_title">The Gallery Album folder is empty</string>
+    <string name="feed_screen_empty_gallery_description">Don\'t you worry, it is never late to start scanning documents.\nNew documents will be waiting here for you when you save them to gallery.</string>
+    <string name="feed_screen_no_permission_title">No permission to read the Gallery</string>
+    <string name="feed_screen_no_permission_description">It seems there is no permission to access your scanned documents album.\nThough the documents won\'t appear here, you can always find them in the photos app.</string>
+    <string name="feed_screen_start_flow">Scan</string>
+
+    <string name="preview_screen_title">Document Preview</string>
+
+    <string name="documents_stitcher_screen_title">Documents Stitcher</string>
+    <string name="documents_stitcher_screen_pick_media">Pick media</string>
+    <string name="documents_stitcher_screen_open_camera">Take a picture</string>
+    <string name="documents_stitcher_screen_proceed_button">Proceed</string>
+    <string name="documents_stitcher_screen_stitch_button">Stitch</string>
+    <string name="documents_stitcher_screen_document_preview_template">Page %d</string>
+    <string name="documents_stitcher_screen_document_save_template">Document Scan %s</string>
+
+    <string name="document_cropper_title">Select Area To Crop</string>
+    <string name="document_cropper_crop_button">Crop</string>
+
+    <string name="document_editor_title">Edit Document</string>
+    <string name="document_editor_save">Save</string>
+    <string name="document_editor_rotate_90_cw">Rotate 90 Clockwise</string>
+    <string name="document_editor_binarisation">Binarise</string>
+    <string name="document_editor_filter">Filter</string>
+    <string name="document_editor_denoising">Denoising</string>
+    <string name="document_editor_contrast">Contrast</string>
+
+    <string name="document_editor_binarisation_global">Global</string>
+    <string name="document_editor_binarisation_adaptive_mean">Adaptive mean</string>
+    <string name="document_editor_binarisation_adaptive_gaussian">Adaptive gaussian</string>
+    <string name="document_editor_binarisation_otsu">Otsu</string>
+    <string name="document_editor_binarisation_triangle">Triangle</string>
+    <string name="document_editor_binarisation_char">Character threshold</string>
+
+    <string name="document_editor_filter_box">Box</string>
+    <string name="document_editor_filter_gaussian">Gaussian</string>
+    <string name="document_editor_filter_median">Median</string>
+    <string name="document_editor_filter_bilateral">Bilateral</string>
+
+    <string name="document_editor_denoising_tvl1">TVL1</string>
+    <string name="document_editor_denoising_fastni">Fast NI</string>
+
+    <string name="document_editor_contrast_mult">Mutl</string>
+    <string name="document_editor_contrast_histogram">Histogram</string>
+    <string name="document_editor_contrast_clahe">Clahe</string>
+</resources>
